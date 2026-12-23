@@ -4,6 +4,8 @@ Static site showing upcoming sunrise/sunset/twilight, moon rise/set and phases, 
 
 Live: https://evgeniyarbatov.github.io/solar-lunar-times/
 
+![Countdowns to the next sun and moon events, with live sun and moon position](docs/screenshot.png)
+
 ## How it works
 
 The browser requests geolocation, then computes solar and lunar events client-side with [suncalc](https://github.com/mourner/suncalc) (Jean Meeus algorithms). Only events still in the future are shown; the view refreshes periodically so past events drop off without redeploying.
